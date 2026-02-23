@@ -1,0 +1,27 @@
+{
+  "name": "blackbox-htb",
+  "version": "1.0.0",
+  "description": "Black-box and grey-box penetration testing plugin for HackTheBox machine challenges. Provides automated reconnaissance, enumeration, exploitation guidance, and privilege escalation for Linux, Windows, and Active Directory environments.",
+  "author": {
+    "name": "Shayaun Nejad",
+    "url": "https://github.com/allsmog"
+  },
+  "repository": "https://github.com/allsmog/blackbox-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "HTB",
+    "HackTheBox",
+    "penetration-testing",
+    "black-box",
+    "grey-box",
+    "CTF",
+    "reconnaissance",
+    "enumeration",
+    "privilege-escalation",
+    "Active-Directory",
+    "nmap",
+    "crackmapexec",
+    "linpeas",
+    "winpeas"
+  ]
+}
