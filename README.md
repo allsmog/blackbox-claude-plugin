@@ -1,8 +1,10 @@
 # blackbox-claude-plugin
 
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Claude Code plugin for black-box and grey-box penetration testing on HackTheBox machines.
 
-> Part of a security plugin suite alongside [whitebox-claude-plugin](https://github.com/allsmog/whitebox-claude-plugin) and [pwn-claude-plugin](https://github.com/allsmog/pwn-claude-plugin).
+> Part of a security plugin suite alongside [VulnScout](https://github.com/allsmog/vuln-scout) and [pwn-claude-plugin](https://github.com/allsmog/pwn-claude-plugin).
 
 ## Features
 
